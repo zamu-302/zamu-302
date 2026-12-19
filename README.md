@@ -4,7 +4,6 @@
 <a href="https://github.com/zamu-302"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=7AA2F7&center=true&vCenter=true&width=680&lines=Systems+Programming+%26+Low-Latency+C%2B%2B20;Storage+Engines+%C2%B7+Lock-Free+Concurrency;Quantitative+Development+%C2%B7+First-Principles+Engineering" alt="Typing SVG" /></a>
 </p>
 <p>
-<a href="https://github.com/zamu-302"><img src="https://img.shields.io/badge/GitHub-zamu--302-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://codeforces.com/profile/zamuuu"><img src="https://img.shields.io/badge/Codeforces-zamuuu-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 <a href="https://t.me/samkernel"><img src="https://img.shields.io/badge/Devlog-Sam's_Kernel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Devlog" /></a>
 <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Samuel_Admaw-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -12,7 +11,6 @@
 </p>
 </div>
 
-## `whoami`
 
 ```cpp
 struct Engineer {
